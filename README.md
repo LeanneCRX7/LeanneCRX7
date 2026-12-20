@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there! I'm Leanne, a 3rd-year CS Student @ UCI 👋
 
 <!--
 **XCCX-02/XCCX-02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<pre>
+    💻 C++ • Python • Java
+    🌱 Networking Basics • Bash
+    🎮 Badminton • Games • Anime • Code • Music
+</pre>
+
+## Contact Me 📫
+Reach me at: 
